@@ -44,7 +44,7 @@
       <ul>
         <li>Calendar access, if granted, is used to read upcoming events from your device calendars and display them on your desk display.</li>
         <li>Location access, if granted, is used for local weather, the Daylight widget, the Earth and Horizon backgrounds, backgrounds whose light follows the Sun (such as Green Room and Catnap), the Daylight, Green Room, and Horizon widgets on your Home Screen and Lock Screen, and the current-location city in the Time Together widget. A resolved place, including approximate coordinates, place name, and time zone, may be cached locally on your device.</li>
-        <li>Photos access, if granted, is used to display photos in the Photos widget. Photo selections and related identifiers may be stored locally on your device so your widget configuration can be restored.</li>
+        <li>Photos access, if granted, is used to display photos in the Photos widget and the Home Screen Photos widget. Photo selections and related identifiers may be stored locally on your device so your widget configuration can be restored, and the Home Screen Photos widget keeps small copies of the photos it shows on your device.</li>
         <li>Motion access, if granted, is used to notice when the device moves so Smart Dimming can brighten the display.</li>
         <li>Alarm access, if granted, is used to schedule the Morning Alarm on your device.</li>
         <li>App settings, such as display hours and visual preferences, are stored locally on your device.</li>
@@ -81,7 +81,9 @@
       <p>Rendered photo images are not written by the app to a persistent image cache. The app keeps only the most recently displayed image for each Photos widget in memory, and that in-memory cache is released when the app process ends.</p>
       <p>So the Photos widget can skip documents, such as receipts and whiteboards, and leave out photos of people at night, the app checks photos on your device with Apple's Vision framework. It looks only at small previews already on your device and never downloads photos from iCloud for this. While your device is charging and the app is open, it checks photos slowly so the widget rarely has to wait.</p>
       <p>The results are saved in a small file on your device so photos aren't checked twice. For each photo checked, the file keeps the photo's identifier, the number of people found, whether a cat or dog was found, and scene labels such as "document" or "beach". It does not keep any image or face data.</p>
-      <p>Your photos, and the results of these checks, are not sent to the developer.</p>
+      <p>A Home Screen widget can't read your photo library itself, so for the Home Screen Photos widget the app picks up to 100 photos from the source you choose (such as Favorites or an album), leaving out screenshots, documents and hidden photos with the same on-device checks. It saves a small JPEG copy of each picked photo, about 900 pixels on the short side, in a folder on your device that only the app and its widgets can read, together with a list of each photo's identifier and whether people were found in it, so the widget can leave out photos of people at night.</p>
+      <p>When you open the app with the widget on your Home Screen and the copies are a few hours old, or when you change the widget's source, the app picks the photos again and deletes copies of photos that are no longer picked. All copies are deleted when you delete the app.</p>
+      <p>Your photos, the copies, and the results of these checks are not sent to the developer.</p>
 
       <h2>Motion and Smart Dimming</h2>
       <p>If you grant Motion &amp; Fitness access, the app uses Apple's Core Motion framework to detect whether the device is still or moving. Smart Dimming uses this to dim the display when the device is still and brighten it when the device moves. Motion data is processed on your device while the app is running and is not stored or sent to the developer.</p>
@@ -110,8 +112,8 @@
       <h2>Data Retention and Deletion</h2>
       <p>AlwaysOn Desk Clock does not store user data on developer-controlled servers. The background download counts described above are anonymous totals and are kept for as long as they are useful to the developer.</p>
       <p>Calendar event information, weather results, and motion data are used temporarily while the app is running and are not persistently stored by the app.</p>
-      <p>App settings, widget layout preferences (including Time Together names, places, and hours), the cached location, Photos widget configuration identifiers, the results of on-device photo checks, alarm settings, downloaded backgrounds, and rating and feedback flags may be stored locally on your device. They remain on your device until you change or reset them, delete the app, or clear related device data.</p>
-      <p>Rendered Photos widget images are kept only in memory by the app and are not persistently cached to disk by the app.</p>
+      <p>App settings, widget layout preferences (including Time Together names, places, and hours), the cached location, Photos widget configuration identifiers, the results of on-device photo checks, the Home Screen Photos widget's photo copies, alarm settings, downloaded backgrounds, and rating and feedback flags may be stored locally on your device. They remain on your device until you change or reset them, delete the app, or clear related device data.</p>
+      <p>Rendered Photos widget images are kept only in memory by the app and are not persistently cached to disk by the app. The Home Screen Photos widget is the exception: it keeps the small photo copies described above until they are replaced or the app is deleted.</p>
       <p>If you email feedback to the developer, you can ask for that email to be deleted by contacting the developer.</p>
 
       <h2>Your Choices</h2>
@@ -126,7 +128,7 @@
 
       <h2>Changes</h2>
       <p>This Privacy Policy may be updated from time to time. Any changes will be posted on this page.</p>
-      <p>This Privacy Policy is effective as of November 12, 2026.</p>
+      <p>This Privacy Policy is effective as of December 6, 2026.</p>
 
       <h2>Contact Us</h2>
       <p>If you have questions about this Privacy Policy or the app's privacy practices, use the <a href="../../support/?app=alwayson">AlwaysOn support form</a>.</p>
