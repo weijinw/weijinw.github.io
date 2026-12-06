@@ -272,6 +272,14 @@
       "category": "nature",
       "previewURL": "packages/lily-bouquet/1/assets/LilyBouquetLandscape.png",
       "manifestURL": "packages/lily-bouquet/1/manifest.json"
+    },
+    {
+      "id": "frosted-lantern",
+      "version": 1,
+      "title": "Frosted Lantern",
+      "category": "nature",
+      "previewURL": "packages/frosted-lantern/1/assets/FrostedLanternLandscape.png",
+      "manifestURL": "packages/frosted-lantern/1/manifest.json"
     }
   ],
   "featured": [
@@ -309,6 +317,24 @@
         "en": "Happy Holidays",
         "es": "Felices fiestas",
         "zh-Hans": "节日快乐"
+      }
+    },
+    {
+      "background": {
+        "id": "christmas-lantern",
+        "version": 1,
+        "title": "Christmas Lantern",
+        "category": "art",
+        "previewURL": "packages/christmas-lantern/1/assets/ChristmasLanternLandscape.png",
+        "manifestURL": "packages/christmas-lantern/1/manifest.json"
+      },
+      "regions": ["US", "CA", "GB", "IE", "AU", "NZ", "PR", "MX", "ES", "PH"],
+      "start": "2026-12-10",
+      "end": "2026-12-27",
+      "headline": {
+        "en": "Merry Christmas",
+        "es": "Feliz Navidad",
+        "zh-Hans": "圣诞快乐"
       }
     }
   ]
