@@ -1,0 +1,26 @@
+{
+  "formatVersion": 1,
+  "id": "frosted-lantern",
+  "version": 1,
+  "title": "Frosted Lantern",
+  "foregroundColors": [
+    "#FFFFFF",
+    "#FFE2A8",
+    "#FFD0DE",
+    "#C8F5E8",
+    "#E2D6FF"
+  ],
+  "definitionURL": "definition.json",
+  "assets": [
+    {
+      "name": "FrostedLanternLandscape",
+      "fileName": "FrostedLanternLandscape.png",
+      "url": "assets/FrostedLanternLandscape.png"
+    },
+    {
+      "name": "FrostedLanternPortrait",
+      "fileName": "FrostedLanternPortrait.png",
+      "url": "assets/FrostedLanternPortrait.png"
+    }
+  ]
+}

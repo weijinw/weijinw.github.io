@@ -272,6 +272,14 @@
       "category": "nature",
       "previewURL": "packages/lily-bouquet/1/assets/LilyBouquetLandscape.png",
       "manifestURL": "packages/lily-bouquet/1/manifest.json"
+    },
+    {
+      "id": "frosted-lantern",
+      "version": 1,
+      "title": "Frosted Lantern",
+      "category": "nature",
+      "previewURL": "packages/frosted-lantern/1/assets/FrostedLanternLandscape.png",
+      "manifestURL": "packages/frosted-lantern/1/manifest.json"
     }
   ],
   "featured": [
