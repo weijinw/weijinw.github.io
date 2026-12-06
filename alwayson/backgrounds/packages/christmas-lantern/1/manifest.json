@@ -1,0 +1,26 @@
+{
+  "formatVersion": 1,
+  "id": "christmas-lantern",
+  "version": 1,
+  "title": "Christmas Lantern",
+  "foregroundColors": [
+    "#FFFFFF",
+    "#FFE2A8",
+    "#FFC9C9",
+    "#C8F2D0",
+    "#D6E6FF"
+  ],
+  "definitionURL": "definition.json",
+  "assets": [
+    {
+      "name": "ChristmasLanternLandscape",
+      "fileName": "ChristmasLanternLandscape.png",
+      "url": "assets/ChristmasLanternLandscape.png"
+    },
+    {
+      "name": "ChristmasLanternPortrait",
+      "fileName": "ChristmasLanternPortrait.png",
+      "url": "assets/ChristmasLanternPortrait.png"
+    }
+  ]
+}
