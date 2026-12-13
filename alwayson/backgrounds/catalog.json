@@ -337,5 +337,17 @@
         "zh-Hans": "圣诞快乐"
       }
     }
+  ],
+  "promotions": [
+    {
+      "backgroundID": "frosted-lantern",
+      "start": "2026-12-12",
+      "end": "2026-12-19",
+      "subtitle": {
+        "en": "New this week",
+        "es": "Nuevo esta semana",
+        "zh-Hans": "本周新上"
+      }
+    }
   ]
 }
