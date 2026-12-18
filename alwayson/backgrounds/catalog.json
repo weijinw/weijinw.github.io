@@ -280,6 +280,14 @@
       "category": "nature",
       "previewURL": "packages/frosted-lantern/1/assets/FrostedLanternLandscape.png",
       "manifestURL": "packages/frosted-lantern/1/manifest.json"
+    },
+    {
+      "id": "tropical-night",
+      "version": 1,
+      "title": "Tropical Night",
+      "category": "nature",
+      "previewURL": "packages/tropical-night/1/assets/TropicalNightLandscape.png",
+      "manifestURL": "packages/tropical-night/1/manifest.json"
     }
   ],
   "featured": [
@@ -343,6 +351,16 @@
       "backgroundID": "frosted-lantern",
       "start": "2026-12-12",
       "end": "2026-12-19",
+      "subtitle": {
+        "en": "New this week",
+        "es": "Nuevo esta semana",
+        "zh-Hans": "本周新上"
+      }
+    },
+    {
+      "backgroundID": "tropical-night",
+      "start": "2026-12-21",
+      "end": "2026-12-28",
       "subtitle": {
         "en": "New this week",
         "es": "Nuevo esta semana",
