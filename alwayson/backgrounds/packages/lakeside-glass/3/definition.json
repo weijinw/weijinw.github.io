@@ -61,7 +61,8 @@
         "condition": "clear",
         "daylight": false,
         "asset": {
-          "landscape": "ClearNightLandscape"
+          "landscape": "ClearNightLandscape",
+          "portrait": "ClearNightPortrait"
         }
       }
     ],
