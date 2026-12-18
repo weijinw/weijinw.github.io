@@ -370,14 +370,6 @@
   ],
   "weather": [
     {
-      "id": "lakeside-weather",
-      "version": 1,
-      "title": "Lakeside Weather",
-      "category": "places",
-      "previewURL": "packages/lakeside-weather/1/assets/ClearDayLandscape.jpg",
-      "manifestURL": "packages/lakeside-weather/1/manifest.json"
-    },
-    {
       "id": "lakeside-glass",
       "version": 1,
       "title": "Lakeside Glass",
