@@ -1,0 +1,36 @@
+{
+  "formatVersion": 1,
+  "id": "lakeside-weather",
+  "version": 1,
+  "title": "Lakeside Weather",
+  "foregroundColors": [
+    "#FFFFFF",
+    "#FFE2A8",
+    "#D6E8FF",
+    "#C8F5E8",
+    "#FFD6C8"
+  ],
+  "definitionURL": "definition.json",
+  "assets": [
+    {
+      "name": "ClearDayLandscape",
+      "fileName": "ClearDayLandscape.jpg",
+      "url": "assets/ClearDayLandscape.jpg"
+    },
+    {
+      "name": "RainNightLandscape",
+      "fileName": "RainNightLandscape.jpg",
+      "url": "assets/RainNightLandscape.jpg"
+    },
+    {
+      "name": "SnowNightLandscape",
+      "fileName": "SnowNightLandscape.jpg",
+      "url": "assets/SnowNightLandscape.jpg"
+    },
+    {
+      "name": "FogDayLandscape",
+      "fileName": "FogDayLandscape.jpg",
+      "url": "assets/FogDayLandscape.jpg"
+    }
+  ]
+}
