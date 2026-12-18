@@ -3,9 +3,24 @@
   "id": "lakeside-glass",
   "version": 1,
   "title": "Lakeside Glass",
+  "foregroundColors": [
+    "#FFFFFF",
+    "#FFE2A8",
+    "#D6E8FF",
+    "#C8F5E8",
+    "#FFD6C8"
+  ],
   "definitionURL": "definition.json",
   "assets": [
-    {"name": "ClearDayLandscape", "fileName": "ClearDayLandscape.jpg", "url": "assets/ClearDayLandscape.jpg"},
-    {"name": "ClearNightLandscape", "fileName": "ClearNightLandscape.jpg", "url": "assets/ClearNightLandscape.jpg"}
+    {
+      "name": "ClearDayLandscape",
+      "fileName": "ClearDayLandscape.jpg",
+      "url": "assets/ClearDayLandscape.jpg"
+    },
+    {
+      "name": "ClearNightLandscape",
+      "fileName": "ClearNightLandscape.jpg",
+      "url": "assets/ClearNightLandscape.jpg"
+    }
   ]
 }
