@@ -371,11 +371,11 @@
   "weather": [
     {
       "id": "lakeside-glass",
-      "version": 1,
+      "version": 2,
       "title": "Lakeside Glass",
       "category": "places",
-      "previewURL": "packages/lakeside-glass/1/assets/ClearDayLandscape.jpg",
-      "manifestURL": "packages/lakeside-glass/1/manifest.json"
+      "previewURL": "packages/lakeside-glass/2/assets/ClearDayLandscape.jpg",
+      "manifestURL": "packages/lakeside-glass/2/manifest.json"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "formatVersion": 1,
   "id": "lakeside-glass",
-  "version": 1,
+  "version": 2,
   "title": "Lakeside Glass",
   "foregroundColors": [
     "#FFFFFF",
@@ -21,6 +21,11 @@
       "name": "ClearNightLandscape",
       "fileName": "ClearNightLandscape.jpg",
       "url": "assets/ClearNightLandscape.jpg"
+    },
+    {
+      "name": "ClearDayPortrait",
+      "fileName": "ClearDayPortrait.jpg",
+      "url": "assets/ClearDayPortrait.jpg"
     }
   ]
 }
