@@ -376,6 +376,14 @@
       "category": "places",
       "previewURL": "packages/lakeside-weather/1/assets/ClearDayLandscape.jpg",
       "manifestURL": "packages/lakeside-weather/1/manifest.json"
+    },
+    {
+      "id": "lakeside-glass",
+      "version": 1,
+      "title": "Lakeside Glass",
+      "category": "places",
+      "previewURL": "packages/lakeside-glass/1/assets/ClearDayLandscape.jpg",
+      "manifestURL": "packages/lakeside-glass/1/manifest.json"
     }
   ]
 }
