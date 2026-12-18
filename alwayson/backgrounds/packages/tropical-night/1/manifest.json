@@ -1,0 +1,26 @@
+{
+  "formatVersion": 1,
+  "id": "tropical-night",
+  "version": 1,
+  "title": "Tropical Night",
+  "foregroundColors": [
+    "#FFFFFF",
+    "#FFE2A8",
+    "#FFC9C2",
+    "#C8F5D8",
+    "#BFE6FF"
+  ],
+  "definitionURL": "definition.json",
+  "assets": [
+    {
+      "name": "TropicalNightLandscape",
+      "fileName": "TropicalNightLandscape.png",
+      "url": "assets/TropicalNightLandscape.png"
+    },
+    {
+      "name": "TropicalNightPortrait",
+      "fileName": "TropicalNightPortrait.png",
+      "url": "assets/TropicalNightPortrait.png"
+    }
+  ]
+}
