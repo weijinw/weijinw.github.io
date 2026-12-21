@@ -367,15 +367,5 @@
         "zh-Hans": "本周新上"
       }
     }
-  ],
-  "weather": [
-    {
-      "id": "lakeside-glass",
-      "version": 3,
-      "title": "Lakeside Glass",
-      "category": "places",
-      "previewURL": "packages/lakeside-glass/3/assets/ClearDayLandscape.jpg",
-      "manifestURL": "packages/lakeside-glass/3/manifest.json"
-    }
   ]
 }
